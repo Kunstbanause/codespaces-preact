@@ -3,8 +3,8 @@
 	line-height: 1.5;
 	font-weight: 400;
 
-	color: #222;
-	background-color: #ffffff;
+	color: #fff;
+	background-color: #0a0a0a;
 
 	font-synthesis: none;
 	text-rendering: optimizeLegibility;
@@ -15,18 +15,20 @@
 
 body {
 	margin: 0;
+	background: #0a0a0a;
 }
 
 #app {
 	display: flex;
 	flex-direction: column;
 	min-height: 100vh;
+	background: #0a0a0a;
 }
 
 header {
 	display: flex;
 	justify-content: flex-end;
-	background-color: #673ab8;
+	background: linear-gradient(135deg, #ff9500 0%, #ff6b00 100%);
 }
 
 header nav {

@@ -1,0 +1,165 @@
+.spectral-analyzer-container {
+	width: 100%;
+	max-width: 900px;
+	margin: 0 auto;
+	padding: 20px;
+	background: linear-gradient(135deg, #1a1a1a 0%, #2d2d2d 100%);
+	border-radius: 12px;
+	box-shadow: 0 8px 32px rgba(0, 0, 0, 0.3);
+}
+
+.drop-zone {
+	border: 2px dashed #ff9500;
+	border-radius: 8px;
+	padding: 40px;
+	text-align: center;
+	cursor: pointer;
+	transition: all 0.3s ease;
+	background: rgba(255, 149, 0, 0.05);
+}
+
+.drop-zone.dragging {
+	background: rgba(255, 149, 0, 0.15);
+	border-color: #ffc633;
+	transform: scale(1.02);
+}
+
+.drop-zone-content {
+	pointer-events: none;
+}
+
+.drop-zone-content p {
+	margin: 10px 0;
+	color: #fff;
+	font-size: 16px;
+	font-weight: 500;
+}
+
+.drop-zone-content .or-text {
+	color: #999;
+	font-size: 14px;
+	margin: 20px 0;
+}
+
+.file-input-label {
+	display: inline-block;
+	padding: 10px 24px;
+	background: linear-gradient(135deg, #ff9500 0%, #ff6b00 100%);
+	color: white;
+	border: none;
+	border-radius: 6px;
+	cursor: pointer;
+	font-weight: 600;
+	transition: transform 0.2s ease;
+	pointer-events: auto;
+}
+
+.file-input-label:hover {
+	transform: translateY(-2px);
+	box-shadow: 0 6px 12px rgba(255, 107, 0, 0.4);
+}
+
+.file-input {
+	display: none;
+}
+
+.analyzer-section {
+	margin-top: 30px;
+	animation: slideIn 0.5s ease;
+}
+
+@keyframes slideIn {
+	from {
+		opacity: 0;
+		transform: translateY(20px);
+	}
+	to {
+		opacity: 1;
+		transform: translateY(0);
+	}
+}
+
+.spectrum-canvas {
+	width: 100%;
+	height: auto;
+	display: block;
+	background: #0a0a0a;
+	border-radius: 8px;
+	margin-bottom: 20px;
+	cursor: pointer;
+	box-shadow: 0 4px 12px rgba(0, 0, 0, 0.5);
+	max-width: 800px;
+	height: auto;
+}
+
+.spectrum-canvas:hover {
+	box-shadow: 0 6px 16px rgba(255, 149, 0, 0.2);
+}
+
+.controls {
+	display: flex;
+	align-items: center;
+	gap: 20px;
+	padding: 15px;
+	background: rgba(255, 149, 0, 0.08);
+	border-radius: 8px;
+}
+
+.play-button {
+	padding: 10px 24px;
+	background: linear-gradient(135deg, #ff9500 0%, #ff6b00 100%);
+	color: white;
+	border: none;
+	border-radius: 6px;
+	font-weight: 600;
+	cursor: pointer;
+	transition: all 0.2s ease;
+	font-size: 14px;
+}
+
+.play-button:hover {
+	transform: translateY(-2px);
+	box-shadow: 0 6px 12px rgba(255, 107, 0, 0.4);
+}
+
+.play-button:active {
+	transform: translateY(0);
+}
+
+.time-display {
+	color: #fff;
+	font-family: 'Courier New', monospace;
+	font-size: 14px;
+	flex: 1;
+}
+
+.time-display span {
+	display: inline-block;
+}
+
+@media (max-width: 600px) {
+	.spectral-analyzer-container {
+		padding: 15px;
+	}
+
+	.drop-zone {
+		padding: 25px;
+	}
+
+	.drop-zone-content p {
+		font-size: 14px;
+	}
+
+	.controls {
+		flex-direction: column;
+		align-items: stretch;
+	}
+
+	.play-button {
+		width: 100%;
+	}
+
+	.time-display {
+		text-align: center;
+	}
+}

@@ -1,47 +1,34 @@
-img {
-	margin-bottom: 1.5rem;
+.home {
+	text-align: center;
+	padding: 20px;
+	background: linear-gradient(135deg, #0a0a0a 0%, #1a1a1a 100%);
+	min-height: 100vh;
 }
 
-img:hover {
-	filter: drop-shadow(0 0 2em #673ab8aa);
+.home h1 {
+	font-size: 2.5rem;
+	margin: 1rem 0 0.5rem;
+	background: linear-gradient(135deg, #ff9500 0%, #ff6b00 100%);
+	-webkit-background-clip: text;
+	-webkit-text-fill-color: transparent;
+	background-clip: text;
+	font-weight: 700;
 }
 
-.home section {
-	margin-top: 5rem;
-	display: grid;
-	grid-template-columns: repeat(3, 1fr);
-	column-gap: 1.5rem;
-}
-
-.resource {
-	padding: 0.75rem 1.5rem;
-	border-radius: 0.5rem;
-	text-align: left;
-	text-decoration: none;
-	color: #222;
-	background-color: #f1f1f1;
-	border: 1px solid transparent;
-}
-
-.resource:hover {
-	border: 1px solid #000;
-	box-shadow: 0 25px 50px -12px #673ab888;
+.subtitle {
+	font-size: 1.1rem;
+	color: #ccc;
+	margin-bottom: 2rem;
+	font-weight: 300;
 }
 
 @media (max-width: 639px) {
-	.home section {
-		margin-top: 5rem;
-		grid-template-columns: 1fr;
-		row-gap: 1rem;
+	.home h1 {
+		font-size: 2rem;
+	}
+
+	.subtitle {
+		font-size: 1rem;
 	}
 }
 
-@media (prefers-color-scheme: dark) {
-	.resource {
-		color: #ccc;
-		background-color: #161616;
-	}
-	.resource:hover {
-		border: 1px solid #bbb;
-	}
-}
